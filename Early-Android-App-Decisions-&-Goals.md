@@ -10,7 +10,7 @@ Since Android is not owned by one device company, every top manufacturer has tri
 
 **For design:** this means that overly optimizing for certain devices, even top devices, is a mistake.  We need to understand what UI and visual patterns are global or device specific and use that information appropriately.
 
-**For both design & engineering:** that means that when you 'roll your own,'' you often spend a majority of your time ensuring that it works with the range of devices, screens, apps, etc that people have on their phone.  Instead, using supported stock components means that this strain is largely abstracted away from us.  
+**For both design & engineering:** that means that when you 'roll your own,' you often spend a majority of your time ensuring that it works with the range of devices, screens, apps, etc that people have on their phone.  Instead, using supported stock components means that this strain is largely abstracted away from us.  
 
 This does not mean we can't be creative.  There are so many options and customizations even within stock & widely supported libraries.
 
