@@ -8,7 +8,7 @@ Within `android`:
 
 * We compile with Java 1.7:
 ```java
-compileOptions {
+    compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_7
         targetCompatibility JavaVersion.VERSION_1_7
     }
@@ -16,7 +16,7 @@ compileOptions {
 
 * We use build types to [zipalign](http://developer.android.com/tools/help/zipalign.html) release builds. This has a bigger impact if you have a large app with more images
 ```java
-buildTypes {
+    buildTypes {
         release {
             zipAlign true
         }
