@@ -1,7 +1,7 @@
 # Introduction
 Prismatic just released our first native Android app! Download it [**here**](https://play.google.com/store/apps/details?id=com.Prismatic.android).
 
-This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.  Most of this will be painfully obvious for those with Android experience, but we're releasing it incase you're interested in starting your own Android app and figuring out where to start.
+This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.  Most of this will be painfully obvious for those with Android experience, but we're releasing it in case you're interested in building your own Android app and trying to figure out where to start.
 
 I'm very proud that while the team started with no production Android experience, everyone in the company committed production code to this app.
 
@@ -30,4 +30,4 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * **start & end vs left & right:** in xml, those two are the same thing(s) and should always have the same measurements.  They are specifically there to support right to left languages - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#right-to-left-language-support)
 
 ### Acknowledgements
-Thank you to [Mohammad Almalkawi](mohammad almalkawi), [Saud Khan](https://twitter.com/bidyut), our [very astute beta tests](http://getprismatic.com/androidbetatesters) and the many authors of [these libararies](https://github.com/nstevens/androidguide/wiki/Libraries)! 
+Thank you to [Mohammad Almalkawi](mohammad almalkawi), [Saud Khan](https://twitter.com/bidyut), our [very astute beta tests](http://getprismatic.com/androidbetatesters) and the many authors of [these libraries](https://github.com/nstevens/androidguide/wiki/Libraries)! 
