@@ -28,3 +28,6 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * **generating assets:** assets needs to be generated in multiple sizes for the different screen density buckets.  there are tools for doing it automatically from sketch & photoshop - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#generating-assets)
 * **user facing strings:** they should all be in one file for easy editing and translation - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#user-facing-strings)
 * **start & end vs left & right:** in xml, those two are the same thing(s) and should always have the same measurements.  They are specifically there to support right to left languages - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#right-to-left-language-support)
+
+### Acknowledgements
+Thank you to [Mohammad Almalkawi](mohammad almalkawi), [Saud Khan](https://twitter.com/bidyut), our very astute beta tests and the many authors of these libararies! 
