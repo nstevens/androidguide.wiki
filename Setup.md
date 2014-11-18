@@ -1,4 +1,4 @@
-* If you need to get git & github set up, follow [this guide](https://github.com/nstevens/androidguide/wiki/git-setup)
-* Then install both Android Studio (IDE for developing code) and Genny Motion on your computer: [guide](https://github.com/nstevens/androidguide/wiki/Android-Studio-&-Geny-Motion-setup).
+* If you need to get git & github set up, follow [this guide](https://github.com/nstevens/androidguide/wiki/Setting-up-git)
+* Then install both Android Studio (IDE for developing code) and Genny Motion on your computer: [guide](https://github.com/nstevens/androidguide/wiki/Setting-up-Android-Studio-&-Geny-Motion).
 
 We started playing around with Android when Android Studio was 0.3.6 and now it's at a much more stable 0.9.3.  We prefer it to Eclipse and other solutions as it successfully abstracts the user away from some more messy Android internals and has some unique features that help the visual design and testing process easier.  For now, we stay on the default 'Beta' channel that updates every couple of weeks. 
