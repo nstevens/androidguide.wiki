@@ -30,4 +30,4 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * **start & end vs left & right:** in xml, those two are the same thing(s) and should always have the same measurements.  They are specifically there to support right to left languages - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#right-to-left-language-support)
 
 ### Acknowledgements
-Thank you to [Mohammad Almalkawi](mohammad almalkawi), [Saud Khan](https://twitter.com/bidyut), our very astute beta tests and the many authors of these libararies! 
+Thank you to [Mohammad Almalkawi](mohammad almalkawi), [Saud Khan](https://twitter.com/bidyut), our [very astute beta tests](http://getprismatic.com/androidbetatesters) and the many authors of [these libararies](https://github.com/nstevens/androidguide/wiki/Libraries)! 
