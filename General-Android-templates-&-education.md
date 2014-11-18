@@ -4,7 +4,7 @@ There are all the libraries we use in the app today: [libraries](https://github.
 ### Build.gradle
 We use [gradle](http://developer.android.com/sdk/installing/studio-build.html) as our build system, the default with Android Studio.  Here are the customizations we've made to our `build.gradle` file:
 
-Within `android`:
+Within `android {}`:
 
 * We compile with Java 1.7:
 ```java
