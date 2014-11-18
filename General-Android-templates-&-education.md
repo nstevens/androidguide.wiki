@@ -2,7 +2,7 @@
 There are all the libraries we use in the app today: [libraries](https://github.com/nstevens/androidguide/wiki/Libraries)
 
 ### Build.gradle
-We use [gradle](http://developer.android.com/sdk/installing/studio-build.html) as our build system.  Here are the customizations we've made to our `build.gradle` file:
+We use [gradle](http://developer.android.com/sdk/installing/studio-build.html) as our build system, the default with Android Studio.  Here are the customizations we've made to our `build.gradle` file:
 
 Within `android`:
 
@@ -16,9 +16,13 @@ compileOptions {
 
 * We use build types to [zipalign](http://developer.android.com/tools/help/zipalign.html) release builds. This has a bigger impact if you have a large app with more images
 ```java
-compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_7
-        targetCompatibility JavaVersion.VERSION_1_7
+buildTypes {
+        release {
+            zipAlign true
+        }
+
+        debug {
+        }
     }
 ```
 
