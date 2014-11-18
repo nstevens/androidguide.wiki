@@ -1,3 +1,36 @@
+### Android libraries
+There are all the libraries we use in the app today: [libraries](https://github.com/nstevens/androidguide/wiki/Libraries)
+
+### Build.gradle
+We use [gradle](http://developer.android.com/sdk/installing/studio-build.html) as our build system.  Here are the customizations we've made to our `build.gradle` file:
+
+Within `android`:
+
+* We compile with Java 1.7:
+```java
+compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_7
+        targetCompatibility JavaVersion.VERSION_1_7
+    }
+```
+
+* We use build types to [zipalign](http://developer.android.com/tools/help/zipalign.html) release builds. This has a bigger impact if you have a large app with more images
+```java
+compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_7
+        targetCompatibility JavaVersion.VERSION_1_7
+    }
+```
+
+* We use [product flavors](http://tulipemoutarde.be/2013/10/06/gradle-build-variants-for-your-android-project.html) to easily switch between pointing to our own dogfood and production servers:
+```java
+    productFlavors {
+        prod {}
+
+        stage {}
+    }
+```
+
 ### Design templates
 * Google official Phone & Tablet stencils, Photoshop mocks, Action Bar Icons, wear materials, style guide and Color pallete - [link](https://developer.android.com/design/downloads/index.html)
 * Sketch Material Design template - [link](http://www.sketchappsources.com/free-source/653-android-l-tablet-ui-template.html)
