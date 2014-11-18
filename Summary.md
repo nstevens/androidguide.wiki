@@ -1,22 +1,22 @@
 # Introduction
 Prismatic just released our first native Android app! Download it [**here**](https://play.google.com/store/apps/details?id=com.Prismatic.android).
 
-This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.  Most of this will be very basic for those with Android experience, but we're releasing it incase you're interested in starting your own Android app and figuring out where to start.
+This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.  Most of this will be painfully obvious for those with Android experience, but we're releasing it incase you're interested in starting your own Android app and figuring out where to start.
 
 I'm very proud that while the team started with no production Android experience, everyone (engineering, design and marketing) all committed production code to this app.
 
 Let us know if you have any feedback or additions! nick@getprismatic.com
 
 # Summary
-### Getting setup
-* Get your computer & environment set up to commit code! This covers git, Android Studio and Geny Motion setup - [LINK](#getting-set-up)
+### [Getting setup](https://github.com/nstevens/androidguide/wiki/Setup)
+* Get your computer & environment set up to commit code! This covers git, Android Studio and Geny Motion setup: [guide](https://github.com/nstevens/androidguide/wiki/Setup)
 
-### Early Android App Decisions & Goals
-* We've chosen to support all devices Android 4.0 (API 15) and above - [Details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#our-app-will-support-android-40-api-15-and-above)
-* We prefer stock and widely supported libraries over 'rolling our own' whenever possible - [Details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#we-prefer-stock-and-widely-supported-libraries-over-rolling-our-own-whenever-possible)
-* We are creative and take advantage of the unique attributes of Android and new ideas we want to implement. - [Details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#we-are-creative-and-take-advantage-of-the-unique-attributes-of-android)
-* All designs are relative and focus on fragment reuse - [Details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#all-designs-are-relative-and-focus-on-fragment-reuse)
-* We'll use the play store to beta test with real users as early as possible. - [How](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#using-the-play-store-for-alpha--beta-testing)
+### [Early Android App Decisions & Goals](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals)
+* We've chosen to support all devices Android 4.0 (API 15) and above - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#our-app-will-support-android-40-api-15-and-above)
+* We prefer stock and widely supported libraries over 'rolling our own' whenever possible - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#we-prefer-stock-and-widely-supported-libraries-over-rolling-our-own-whenever-possible)
+* We are creative and take advantage of the unique attributes of Android and new ideas we want to implement. - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#we-are-creative-and-take-advantage-of-the-unique-attributes-of-android)
+* All designs are relative and focus on fragment reuse - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#all-designs-are-relative-and-focus-on-fragment-reuse)
+* We'll use the play store to beta test with real users as early as possible. - [how](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#using-the-play-store-for-alpha--beta-testing)
 
 ### General Android education & resources
 * **Android libraries:** There are all the libraries we use in the app today - [LINK](https://github.com/nstevens/androidguide/wiki/Libraries)
