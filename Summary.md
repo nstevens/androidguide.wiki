@@ -19,12 +19,12 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * We'll use the play store to beta test with real users as early as possible. - [how](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#using-the-play-store-for-alpha--beta-testing)
 
 ### [General Android education & resources](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education)
-* **Android libraries:** There are all the libraries we use in the app today - [LINK](https://github.com/nstevens/androidguide/wiki/Libraries)
-* **Design resources:** fonts, colors, icons, stencils for sketch and photoshop etc: [LINK](#design-templates)
-* **General education** and other android resources - [LINK](#general-education-and-other-guides)
+* **Android libraries:** There are all the libraries we use in the app today: [libraries](https://github.com/nstevens/androidguide/wiki/Libraries)
+* **Design resources:** fonts, colors, icons, stencils for sketch and photoshop etc: [resources](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#design-templates)
+* **General education** and other android resources: [education](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#general-education-and-other-guides)
 
 ### [Day to day tips](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips)
 * **dp & sp:** remember to always use density independent pixels (dp) with all measurements and scale-independent pixels (sp) with fonts. dp is your friend but will still require specific testing, and there are tools for when you want to generate assets at multiple densities - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#dp--sp)
-* **generating assets:** assets needs to be generated in multiple sizes for the different screen density buckets.  there are tools for doing it automatically from sketch & photoshop - [LINK](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#generating-assets)
-* **user facing strings:** they should all be in one file for easy editing and translation - [LINK](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#user-facing-strings)
-* **start & end vs left & right:** in xml, those two are the same thing(s) and should always have the same measurements.  They are specifically there to support right to left languages - [LINK](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#right-to-left-language-support)
+* **generating assets:** assets needs to be generated in multiple sizes for the different screen density buckets.  there are tools for doing it automatically from sketch & photoshop - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#generating-assets)
+* **user facing strings:** they should all be in one file for easy editing and translation - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#user-facing-strings)
+* **start & end vs left & right:** in xml, those two are the same thing(s) and should always have the same measurements.  They are specifically there to support right to left languages - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#right-to-left-language-support)
