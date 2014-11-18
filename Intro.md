@@ -1,15 +1,15 @@
 # Introduction
 Prismatic just released our first native Android app! Download it [here](https://play.google.com/store/apps/details?id=com.Prismatic.android) 
 
-We're very proud that while the team started with no production Android experience, everyone (engineering, design and marketing) all committed production code to this app.
-
 This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.  Most of this will be very basic for those with Android experience, but we're releasing it incase you're interested in starting your own Android app and figuring out where to start.
+
+I'm very proud that while the team started with no production Android experience, everyone (engineering, design and marketing) all committed production code to this app.
 
 Let us know if you have any feedback or additions! nick@getprismatic.com
 
 # Summary
 ### Getting setup
-* Get your computer & environment set up to commit code! This covers git, Android Studio and Geny Motion setup:
+* Get your computer & environment set up to commit code! This covers git, Android Studio and Geny Motion setup - [LINK](https://github.com/nstevens/androidguide/wiki/git-setup)
 
 ### Early Android App Decisions & Goals
 * We've chosen to support all devices Android 4.0 (API 15) and above. [WHY]
