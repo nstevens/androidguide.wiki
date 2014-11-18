@@ -1,5 +1,5 @@
 # Introduction
-Prismatic just released our first native Android app! Download it [here](https://play.google.com/store/apps/details?id=com.Prismatic.android) 
+Prismatic just released our first native Android app! Download it [**here**](https://play.google.com/store/apps/details?id=com.Prismatic.android) 
 
 This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.  Most of this will be very basic for those with Android experience, but we're releasing it incase you're interested in starting your own Android app and figuring out where to start.
 
