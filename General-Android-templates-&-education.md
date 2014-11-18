@@ -1,6 +1,6 @@
 ### Design templates
-* Google official Phone & Tablet stencils, Photoshop mocks, Action Bar Icons, wear materials, style guide and Color pallete - [LINK](https://developer.android.com/design/downloads/index.html)
-* Sketch Material Design template - [LINK](http://www.sketchappsources.com/free-source/653-android-l-tablet-ui-template.html)
+* Google official Phone & Tablet stencils, Photoshop mocks, Action Bar Icons, wear materials, style guide and Color pallete - [link](https://developer.android.com/design/downloads/index.html)
+* Sketch Material Design template - [link](http://www.sketchappsources.com/free-source/653-android-l-tablet-ui-template.html)
 
 ### General education and other guides
 * Good 'designing for android' intro - [slideshare link](http://www.slideshare.net/yiibu/designing-for-diversity-how-to-stop-worrying-and-embrace-the-android-revolution/86)
