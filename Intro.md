@@ -9,19 +9,19 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 
 # Summary
 ### Getting setup
-* Get your computer & environment set up to commit code! This covers git, Android Studio and Geny Motion setup - [LINK](https://github.com/nstevens/androidguide/wiki/git-setup)
+* Get your computer & environment set up to commit code! This covers git, Android Studio and Geny Motion setup - [LINK](#getting-set-up)
 
 ### Early Android App Decisions & Goals
-* We've chosen to support all devices Android 4.0 (API 15) and above. [WHY]
-* We prefer stock and widely supported libraries over rolling our own whenever possible.
-* We are creative and take advantage of the unique attributes of Android and new ideas we want to implement
-* All designs are relative and focus on fragment reuse
-* We'll use the play store to beta test with real users as early as possible.
+* We've chosen to support all devices Android 4.0 (API 15) and above - [Details](#our-app-will-support-android-40-api-15-and-above)
+* We prefer stock and widely supported libraries over 'rolling our own' whenever possible - [Details](#we-prefer-stock-and-widely-supported-libraries-over-rolling-our-own-whenever-possible)
+* We are creative and take advantage of the unique attributes of Android and new ideas we want to implement. - [Details](#we-are-creative-and-take-advantage-of-the-unique-attributes-of-android)
+* All designs are relative and focus on fragment reuse - [Details](#all-designs-are-relative-and-focus-on-fragment-reuse)
+* We'll use the play store to beta test with real users as early as possible. - [How](#using-the-play-store-for-alpha--beta-testing)
 
 ### General Android education & resources
-* **Our favorite Android libraries** There are all the libraries we use in the app today - LINK
-* Design resources: fonts, colors, icons, stencils for sketch and photoshop etc: LINK
-* General education and other android resources - LINK
+* **Android libraries:** There are all the libraries we use in the app today - [LINK](https://github.com/nstevens/androidguide/wiki/Libraries)
+* **Design resources:** fonts, colors, icons, stencils for sketch and photoshop etc: [LINK](#design-templates)
+* **General education** and other android resources - [LINK](#general-education-and-other-guides)
 
 ### Day to day tips
 * **dp & sp:** remember to always use density independent pixels (dp) with all measurements and scale-independent pixels (sp) with fonts. dp is your friend but will still require specific testing, and there are tools for when you want to generate assets at multiple densities - [LINK](#dp--sp)
@@ -30,39 +30,32 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * **start & end vs left & right:** in xml, those two are the same thing(s) and should always have the same measurements.  They are specifically there to support right to left languages - [LINK](#right-to-left-language-support)
 
 # Getting set up
-If you would like to have copy of the latest code and the opportunity to test and commit changes, follow this guide.
-
-* If you need to get git & github set up, follow this guide: [guide for non eng](https://github.com/Prismatic/wiki/wiki/git-&-github-at-Prismatic-for-non-eng))
+* If you need to get git & github set up, follow [this guide](https://github.com/Prismatic/wiki/wiki/git-&-github-at-Prismatic-for-non-eng)
 * Install both Android Studio (IDE for developing code) and Genny Motion on your computer: ([guide](https://github.com/Prismatic/wiki/wiki/Setting-up-Android-Studio-and-Genymotion)).
 
-We started playing around with Android when Android Studio was 0.3.6 and now it's at a much more stable 0.9.3.  We prefer it to Eclipse and other solutions as it successfully abstracts the user away from some more messy Android internals like gradle and has some unique features that help the visual design and testing process easier.  For now, we stay on the default 'Beta' channel that updates every couple of weeks. 
-
+We started playing around with Android when Android Studio was 0.3.6 and now it's at a much more stable 0.9.3.  We prefer it to Eclipse and other solutions as it successfully abstracts the user away from some more messy Android internals and has some unique features that help the visual design and testing process easier.  For now, we stay on the default 'Beta' channel that updates every couple of weeks. 
 
 # Early Android App Decisions & Goals
-* We prefer stock and widely supported libraries over rolling our own whenever possible.
-* We are creative and take advantage of the unique attributes of Android and new ideas we want to implement
-* All designs are relative and focus on fragment reuse
-* We'll use the play store to beta test with real users as early as possible.
-
 ### Our app will support Android 4.0 (API 15) and above
-This equates to ~90% of internet connected Android devices as of November, 2014. [source](https://developer.android.com/about/dashboards/index.html)
+This equates to ~90% of internet connected Android devices as of November, 2014. ([source](https://developer.android.com/about/dashboards/index.html))
 
 Android has gone through a lot of rapid change with each of it’s 10 major versions. [Comprehensive ArsTechnica 'History of Android'](http://arstechnica.com/gadgets/2014/06/building-android-a-40000-word-history-of-googles-mobile-os/)
 
-The latest version is Android 5.0, released in October, 2014.  With Android 4.0, Google made a concrete push to standardize widely used techniques, libraries and UI elements.  What that means is writing an app for pre 4.0 often means 2x the amount of code as well as the code you need to write for post 4.0 devices.  Starting an app now and concretely not supporting older versions will save us a lot of implementation and compatibility/QA time.
+The latest version is Android 5.0, released in October, 2014.  With Android 4.0, Google made a concrete push to standardize widely used techniques, libraries and UI elements.  Writing an app for pre 4.0 often means 2x the amount of code as well as the code you need to write for post 4.0 devices.  Starting an app now and concretely not supporting older versions will save us a lot of implementation and compatibility/QA time.
 
 ### We prefer stock and widely supported libraries over 'rolling our own' whenever possible.
-
 Since Android is not owned by one device company, every top manufacturer has tried to differentiate themselves from others by writing custom ‘wrappers,’ launchers, etc on top of the Android Open Source Platform (AOSP).  This means that two Android users with devices made by different manufacturers can have wildly different experiences.  On top of that, service providers (Verizon, Sprint, etc) add their own apps and experiences to differentiate themselves as well.
 
-For design: this means that overly optimizing for certain devices, even top devices, is a mistake.  We need to understand what UI and visual patterns are global or device specific and use that information appropriately.
+**For design:** this means that overly optimizing for certain devices, even top devices, is a mistake.  We need to understand what UI and visual patterns are global or device specific and use that information appropriately.
 
-For both design & engineering: that means that when you 'roll your own,'' you often spend a majority of your time ensuring that it works with the range of devices, screens, apps, etc that people have on their phone.  Instead, using supported stock components means that this strain is largely abstracted away from us.
+**For both design & engineering:** that means that when you 'roll your own,'' you often spend a majority of your time ensuring that it works with the range of devices, screens, apps, etc that people have on their phone.  Instead, using supported stock components means that this strain is largely abstracted away from us.  
 
-This does not mean we can’t be creative.  There are so many options and customizations even within stock & widely supported libraries.
+This does not mean we can't be creative.  There are so many options and customizations even within stock & widely supported libraries.
+
+[These](https://github.com/nstevens/androidguide/wiki/Libraries) are the libraries the Prismatic Android app uses today.
 
 ### We are creative and take advantage of the unique attributes of Android
-Unique Android attributes: global share intents for info coming into and leaving our app, back button and navigation between apps, rich notifications, fragments and scalable design across screen sizes and densities. [@Stammy](twitter.com/stammy) has a good overview of unique attributes [here](http://paulstamatiou.com/android-is-better/).
+Unique Android attributes include global share intents for info coming into and leaving our app, back button and navigation between apps, rich notifications, fragments and scalable design across screen sizes and densities. [@Stammy](twitter.com/stammy) has a good overview of unique attributes [here](http://paulstamatiou.com/android-is-better/).
 
 ### All designs are relative and focus on fragment reuse
 ‘Relative’ so that they can fit with the range of screen size and densities ([details](http://developer.android.com/guide/practices/screens_support.html)).
@@ -72,11 +65,9 @@ Fragment reuse means we can stack views on top of each other on a phone but pote
 ### Using the Play Store for alpha & beta testing
 At Prismatic, we use the Play Store to internally dog food the latest builds (alpha channel) and test newly implemented ideas with a handful of invited beta testers (beta channel) before rolling the changes to everyone (prod channel).
 
-Instructions to set up your own channels are [here - NEED LINK]().
-
+Instructions to set up your own channels are [here](https://github.com/nstevens/androidguide/wiki/Play-Store-Alpha-&-Beta-Channel).
 
 # General Android templates & education
-
 ### Design templates
 * Google official Phone & Tablet stencils, Photoshop mocks, Action Bar Icons, wear materials, style guide and Color pallete - [LINK](https://developer.android.com/design/downloads/index.html)
 * Sketch Material Design template - [LINK](http://www.sketchappsources.com/free-source/653-android-l-tablet-ui-template.html)
@@ -91,9 +82,6 @@ Instructions to set up your own channels are [here - NEED LINK]().
 * Custom Android libraries we could use - [link](http://www.androidviews.net/)
 * Android developer blog - [link](http://android-developers.blogspot.com/)
 * Vogella's Dev Tutorials - [link](http://www.vogella.com/tutorials/android.html)
-
-----------------------------------
-
 
 # Day to day tips
 ### dp & sp
