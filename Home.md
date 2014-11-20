@@ -24,7 +24,7 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * **Design resources:** fonts, colors, icons, stencils for sketch and photoshop etc: [resources](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#design-templates)
 * **General education** and other android resources: [education](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#general-education-and-other-guides)
 
-### [Day to day tips](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips)
+### [Design and xml tips](https://github.com/nstevens/androidguide/wiki/Design-and-xml-tips)
 * **dp & sp:** remember to always use density independent pixels (dp) with all measurements and scale-independent pixels (sp) with fonts. dp is your friend but will still require specific testing, and there are tools for when you want to generate assets at multiple densities - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#dp--sp)
 * **generating assets:** assets needs to be generated in multiple sizes for the different screen density buckets.  there are tools for doing it automatically from sketch & photoshop - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#generating-assets)
 * **user facing strings:** they should all be in one file for easy editing and translation - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#user-facing-strings)
