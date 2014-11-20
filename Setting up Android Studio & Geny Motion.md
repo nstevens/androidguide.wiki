@@ -1,7 +1,7 @@
 ## Download
 * Download the latest [Android Studio](http://developer.android.com/sdk/installing/studio.html)
 * Download the latest [Virtual Box for Mac](https://www.virtualbox.org/wiki/Downloads)
-* Register and download latest [GenyMotion](https://shop.genymotion.com/index.php?controller=order-opc) (free version)
+* Register and download latest [GenyMotion](https://shop.genymotion.com/index.php?controller=order-opc)
 
 ## GenyMotion
 
