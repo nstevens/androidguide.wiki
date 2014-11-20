@@ -4,6 +4,7 @@
 * Register and download latest [GenyMotion](https://shop.genymotion.com/index.php?controller=order-opc)
 
 ## GenyMotion
+Genymotion is a fast Android emulator for testing your app on your computer.
 
 **1.** Install VirtualBox with the default settings
 
@@ -33,11 +34,11 @@ Between rounds, you may have to quit SDK Manager and restart it from the 'Welcom
 
 ### Importing the project
 
-Assuming you are already setup with git and github, first: clone the repo from your terminal:
+Assuming you are already [setup with git and github](https://github.com/nstevens/androidguide/wiki/Setting-up-git), first: clone the repo from your terminal:
 
 ````
 cd ~/
-clone git@github.com:ADDRESS.git
+git clone git@github.com:ADDRESS.git
 ```
 
 If you've previously cloned the repo, make sure you're up to date with the latest
