@@ -1,9 +1,7 @@
 # Introduction
 Prismatic just released our first native Android app! Download it [**here**](https://play.google.com/store/apps/details?id=com.Prismatic.android).
 
-This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.  Most of this will be painfully obvious for those with Android experience, but we're releasing it in case you're interested in building your own Android app and trying to figure out where to start.
-
-I'm very proud that while the team started with no production Android experience, everyone in the company committed production code to this app.
+This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.  This is not a comprehensive guide and most of it is obvious to those with Android experience, but we're releasing it in case you're interested in building your own Android app and figuring out where to start.
 
 Let us know if you have any feedback or additions! nick@getprismatic.com
 
