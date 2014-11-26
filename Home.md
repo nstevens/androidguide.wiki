@@ -7,7 +7,7 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 
 # Summary
 ### [Getting setup](https://github.com/nstevens/androidguide/wiki/Setup)
-* Get your computer & environment set up to commit code! This covers git, Android Studio and Geny Motion setup: [guide](https://github.com/nstevens/androidguide/wiki/Setup)
+* Get your computer & environment set up to commit code! This covers git, Android Studio and Genymotion setup: [guide](https://github.com/nstevens/androidguide/wiki/Setup)
 
 ### [Early Android App Decisions & Goals](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals)
 * We've chosen to support all devices Android 4.0 (API 15) and above - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#our-app-will-support-android-40-api-15-and-above)
