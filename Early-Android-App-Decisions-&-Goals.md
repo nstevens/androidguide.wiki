@@ -3,7 +3,7 @@ This equates to ~90% of internet connected Android devices as of November, 2014.
 
 Android has gone through a lot of rapid change with each of its 10 major versions. [Comprehensive ArsTechnica 'History of Android'](http://arstechnica.com/gadgets/2014/06/building-android-a-40000-word-history-of-googles-mobile-os/)
 
-The latest version is Android 5.0, released in October, 2014.  With Android 4.0, Google made a concrete push to standardize widely used techniques, libraries and UI elements.  Writing an app for pre 4.0 often means 2x the amount of code as well as the code you need to write for post 4.0 devices.  Starting an app now and concretely not supporting older versions will save us a lot of implementation and compatibility/QA time.
+The latest version is Android 5.0, released in October, 2014.  With Android 4.0, Google made a concrete push to standardize widely used techniques, libraries and UI elements.  Writing an app for pre 4.0 means restricting to older APIs, a more limited test suite and often writing more code.  Starting an app now and concretely not supporting older versions will save us a lot of implementation and compatibility/QA time.
 
 ### We prefer stock and widely supported libraries over 'rolling our own' whenever possible.
 Since Android is not owned by one device company, every top manufacturer has tried to differentiate themselves from others by writing custom ‘wrappers,’ launchers, etc on top of the Android Open Source Platform (AOSP).  This means that two Android users with devices made by different manufacturers can have wildly different experiences.  On top of that, service providers (Verizon, Sprint, etc) add their own apps and experiences to differentiate themselves as well.
