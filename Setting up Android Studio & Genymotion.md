@@ -1,16 +1,16 @@
 ## Download
 * Download the latest [Android Studio](http://developer.android.com/sdk/installing/studio.html)
 * Download the latest [Virtual Box for Mac](https://www.virtualbox.org/wiki/Downloads)
-* Register and download latest [GenyMotion](https://shop.genymotion.com/index.php?controller=order-opc)
+* Register and download latest [Genymotion](https://shop.genymotion.com/index.php?controller=order-opc)
 
-## GenyMotion
+## Genymotion
 Genymotion is a fast Android emulator for testing your app on your computer.
 
 **1.** Install VirtualBox with the default settings
 
-**2.** Install GenyMotion by copying over both icons to your Applications folder.
+**2.** Install Genymotion by copying over both icons to your Applications folder.
 
-**3.** Open up GenyMotion and 'Add' a new virtual device.
+**3.** Open up Genymotion and 'Add' a new virtual device.
 
 You can add any VM you want, so long as it matches the Android versions your app supports.  We chose to support Android 4.0.3 (API 15) and above so a lot of people currently have the 'Google Nexus 5 - 4.4.2 - API 19 - 1080x1920' image.
 
