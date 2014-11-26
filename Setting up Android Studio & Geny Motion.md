@@ -12,7 +12,7 @@ Genymotion is a fast Android emulator for testing your app on your computer.
 
 **3.** Open up GenyMotion and 'Add' a new virtual device.
 
-You can add any VM you want, so long as it's Android version 4.0+ (given what we support).  Right now a lot of people have 'Google Nexus 5 - 4.4.2 - API 19 - 1080x1920'
+You can add any VM you want, so long as it matches the Android versions your app supports.  We chose to support Android 4.0.3 (API 15) and above so a lot of people currently have the 'Google Nexus 5 - 4.4.2 - API 19 - 1080x1920' image.
 
 After it's downloaded, you can start the VM by selecting it and pressing 'Play'
 
