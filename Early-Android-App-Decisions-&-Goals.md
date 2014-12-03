@@ -22,7 +22,7 @@ Unique Android attributes include global share intents for info coming into and 
 ### All designs are relative and focus on fragment reuse
 ‘Relative’ so that they can fit with the range of screen size and densities ([details](http://developer.android.com/guide/practices/screens_support.html)).
 
-Fragment reuse means we can stack views on top of each other on a phone but potentially resize and put different fragments together on larger tablets without having to code custom layouts [Android guide](http://developer.android.com/training/basics/fragments/index.html)
+Fragment reuse means we can stack views on top of each other on a phone but potentially resize and put different fragments together on larger tablets without having to code custom layouts ([Android guide](http://developer.android.com/training/basics/fragments/index.html))
 
 ### Using the Play Store for alpha & beta testing
 At Prismatic, we use the Play Store to internally dog food the latest builds (alpha channel) and test newly implemented ideas with a handful of invited beta testers (beta channel) before rolling the changes to everyone (prod channel).
