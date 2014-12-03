@@ -42,6 +42,7 @@ Within `android {}`:
 ### General education and other guides
 * Good 'designing for android' intro - [slideshare link](http://www.slideshare.net/yiibu/designing-for-diversity-how-to-stop-worrying-and-embrace-the-android-revolution/86)
 * Tumblr of 'beautifully designed' android apps - [link](http://androidniceties.tumblr.com/)
+* "Building the Prismatic Android Loader Animation" by [Steven Schafer](https://twitter.com/stevenschafer) - [link](https://medium.com/@stevenschafer/building-the-prismatic-android-loader-animation-989bd7b30dca)
 * Great blog about Android UI patterns - [link](http://www.androiduipatterns.com/) 
 * Mobile UI patterns blog that has good Android examples - [link](http://www.mobile-patterns.com/)
 * Official Android UI guideline - [link](http://developer.android.com/design/index.html)
