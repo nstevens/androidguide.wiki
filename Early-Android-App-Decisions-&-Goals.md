@@ -17,7 +17,7 @@ This does not mean we can't be creative.  There are so many options and customiz
 [These](https://github.com/nstevens/androidguide/wiki/Libraries) are the libraries the Prismatic Android app uses today.
 
 ### We are creative and take advantage of the unique attributes of Android
-Unique Android attributes include global share intents for info coming into and leaving our app, back button and navigation between apps, rich notifications, fragments and scalable design across screen sizes and densities. [@Stammy](twitter.com/stammy) has a good overview of unique attributes [here](http://paulstamatiou.com/android-is-better/).
+Unique Android attributes include global share intents for info coming into and leaving our app, back button and navigation between apps, rich notifications, fragments and scalable design across screen sizes and densities. [@Stammy](http://twitter.com/stammy) has a good overview of unique attributes [here](http://paulstamatiou.com/android-is-better/).
 
 ### All designs are relative and focus on fragment reuse
 ‘Relative’ so that they can fit with the range of screen size and densities ([details](http://developer.android.com/guide/practices/screens_support.html)).
