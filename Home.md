@@ -21,7 +21,8 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * **Using Gradle** - Here are some customizations we made to our gradle settings: [build.gradle](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#buildgradle)
 * **Design resources:** fonts, colors, icons, stencils for sketch and photoshop. A guide to how we added animations to the app: [resources](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#design-templates)
 * **General education** and other android resources: [education](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#general-education-and-other-guides)
-* **Play Store** a script to automate publishing new builds to the Play Store: [github](https://github.com/googlesamples/android-play-publisher-api)
+* **Play Store:** a script to automate publishing new builds to the Play Store: [github](https://github.com/googlesamples/android-play-publisher-api)
+* **Intents:** a handy app to debug how your app handles [intents](http://developer.android.com/guide/components/intents-filters.html): [play store](https://play.google.com/store/apps/details?id=uk.co.ashtonbrsc.android.intentintercept&hl=en)
 
 ### [Design and xml tips](https://github.com/nstevens/androidguide/wiki/Design-and-xml-tips)
 * **dp & sp:** remember to always use density independent pixels (dp) with all measurements and scale-independent pixels (sp) with fonts. dp is your friend but will still require specific testing, and there are tools for when you want to generate assets at multiple densities - [details](https://github.com/nstevens/androidguide/wiki/Day-to-day-tips#dp--sp)
