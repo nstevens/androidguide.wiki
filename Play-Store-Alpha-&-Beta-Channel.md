@@ -14,6 +14,9 @@ At Prismatic, we have an alpha and beta Google Groups for the respective channel
 ### How to invite a user.
 Invite the user to the Google Group and then send them your custom opt-in link.  For example: https://play.google.com/apps/testing/app.package.name
 
+### A script to automate publishing to the Play Store
+[This script](https://github.com/googlesamples/android-play-publisher-api) automatically pushes a new apk to the alpha channel (by default).
+
 ### Final note on the `versionCode`
 If the `versionCode` is higher on Production than an Alpha or Beta build, those users will automatically get the Production Build and later update to the Alpha or Beta again if a new apk overtakes the production `versionCode` again.
 
