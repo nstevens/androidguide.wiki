@@ -1,1 +1,1 @@
-Back to [home](https://github.com/nstevens/androidguide/wiki/)
+[Home](https://github.com/nstevens/androidguide/wiki/)
