@@ -45,7 +45,7 @@ Within `android {}`:
 * "Building the Prismatic Android Loader Animation" by [Steven Schafer](https://twitter.com/stevenschafer) - [link](https://medium.com/@stevenschafer/building-the-prismatic-android-loader-animation-989bd7b30dca)
 * Great blog about Android UI patterns - [link](http://www.androiduipatterns.com/) 
 * Mobile UI patterns blog that has good Android examples - [link](http://www.mobile-patterns.com/)
-* Official Android UI guideline - [link](http://developer.android.com/design/index.html)
+* Official Android Material UI guidelines - [link](http://www.google.com/design/spec/material-design)
 * Android stencils - [link](http://developer.android.com/design/downloads/index.html)
 * Custom Android libraries we could use - [link](http://www.androidviews.net/)
 * Android developer blog - [link](http://android-developers.blogspot.com/)
