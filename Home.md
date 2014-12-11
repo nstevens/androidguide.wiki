@@ -33,3 +33,5 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 
 ### Acknowledgements
 Thank you to [Mohammad Almalkawi](https://twitter.com/moh), [Saud Khan](https://twitter.com/bidyut), [Ade Oshineye](https://plus.google.com/+AdeOshineye), [Paul Matthews](https://plus.google.com/+PaulMatthews86), and our [very astute beta tests](http://getprismatic.com/androidbetatesters) and the many authors of [these libraries](https://github.com/nstevens/androidguide/wiki/Libraries)! 
+
+Let me know if you have any feedback or tips on [email](mailto:nick@getprismatic.com) or [Twitter](http://twitter.com/njs)!
