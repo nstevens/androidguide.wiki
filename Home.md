@@ -11,7 +11,7 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * Get your computer & environment set up to commit code! This covers git, Android Studio and Genymotion setup: [guide](https://github.com/nstevens/androidguide/wiki/Setup)
 
 ### [Early Android App Decisions & Goals](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals)
-* We've chosen to support all devices Android 4.0.3 (API 15) and above - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#our-app-will-support-android-40-api-15-and-above)
+* We've chosen to support all devices Android 4.0.3 (API 15) and above - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#our-app-will-support-android-403-api-15-and-above)
 * We prefer stock and widely supported libraries over 'rolling our own' whenever possible - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#we-prefer-stock-and-widely-supported-libraries-over-rolling-our-own-whenever-possible)
 * We are creative and take advantage of the unique attributes of Android and new ideas we want to implement. - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#we-are-creative-and-take-advantage-of-the-unique-attributes-of-android)
 * All designs are relative and focus on fragment reuse - [details](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#all-designs-are-relative-and-focus-on-fragment-reuse)
