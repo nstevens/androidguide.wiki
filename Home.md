@@ -18,7 +18,7 @@ Let us know if you have any feedback or additions! nick@getprismatic.com
 * We'll use the play store to beta test with real users as early as possible. - [how](https://github.com/nstevens/androidguide/wiki/Early-Android-App-Decisions-&-Goals#using-the-play-store-for-alpha--beta-testing)
 
 ### [General Android education & resources](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education)
-* **Android libraries:** There are all the libraries we use in the app today: [libraries](https://github.com/nstevens/androidguide/wiki/Libraries)
+* **Android libraries:** These are all the libraries we use in the app today: [libraries](https://github.com/nstevens/androidguide/wiki/Libraries)
 * **Using Gradle** - Here are some customizations we made to our gradle settings: [build.gradle](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#buildgradle)
 * **Design resources:** fonts, colors, icons, stencils for sketch and photoshop. A guide to how we added animations to the app: [resources](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#design-templates)
 * **General education** and other android resources: [education](https://github.com/nstevens/androidguide/wiki/General-Android-templates-&-education#general-education-and-other-guides)
