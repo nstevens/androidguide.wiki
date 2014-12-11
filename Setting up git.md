@@ -33,3 +33,6 @@ git clone git@github.com:ADDRESS.git
 Then you have the code on your computer!  
 
 The best way to learn how to actually use git will be to pair with someone and ask questions the first time you want to make a change.
+
+## Our git practices
+If you plan to be regularly commiting code, please read the [Prismatic Git practices](https://github.com/Prismatic/eng-practices/blob/master/git/20140403-git.md). It covers our branching model, PR and commit rules, etc.
