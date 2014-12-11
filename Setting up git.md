@@ -3,6 +3,7 @@ This basic introduction is intended for anyone getting started with git & github
 ## What is git
 * [Quick overview](http://rogerdudler.github.io/git-guide/)
 * [More in depth](http://git-scm.com/book/en/Git-Basics)
+* [Github's interactive tutorials](https://try.github.io/)
 
 ## Installing git
 Follow steps 3, 4 and 5 of [this guide](http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/)
