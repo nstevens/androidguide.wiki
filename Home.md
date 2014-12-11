@@ -1,5 +1,5 @@
 # Introduction
-Prismatic just released our first native Android app! Download it [**here**](https://play.google.com/store/apps/details?id=com.Prismatic.android).
+[Prismatic](http://getprismatic.com) just released our first native Android app! Download it [**here**](https://play.google.com/store/apps/details?id=com.Prismatic.android).
 
 This is the internal guide I wrote to motivate some early Android decisions and educate everyone on the platform.
 This guide is intended for anyone from a new android engineer who just wants to write code as fast as possible, to designers who are interested in committing style changes or assets to the android repo.
