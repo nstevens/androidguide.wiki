@@ -15,4 +15,4 @@ If you have any questions about how we use them or know of specific libraries we
 * [**Google Play Services**](https://developer.android.com/google/play-services/index.html ) - for the [Google Analytics SDK](https://developers.google.com/analytics/devguides/collection/android/v4/) 
 * [**Google Support Library v13**](https://developer.android.com/tools/support-library/features.html)
 
-We haven't settled on a final testing suite. Right now we're trialing [mockito](https://code.google.com/p/mockito/), [roboelectric](http://robolectric.org/) and [appium](http://appium.io/) with Clojure.  Let us know if you have tips!
+We haven't settled on a final testing suite. Right now we're trialing [mockito](https://code.google.com/p/mockito/), [roboelectric](http://robolectric.org/) and [appium](http://appium.io/) with Clojure.  [Let us know](mailto:nick@getprismatic.com) if you have tips!
