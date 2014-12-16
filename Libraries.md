@@ -11,7 +11,7 @@ If you have any questions about how we use them or know of specific libraries we
 * [**Otto**](http://square.github.io/otto/) - An enhanced Guava-based event bus with emphasis on Android support. 
 * [**Pager Sliding Tab**](https://github.com/astuetz/PagerSlidingTabStrip) - An interactive indicator to navigate between the different pages of a ViewPager
 * [**Circle Image View**](https://github.com/hdodenhof/CircleImageView) - A circular ImageView for Android 
-* [**Crashylytics**](http://try.crashlytics.com/sdk-android/) - crash reporting in real-­time. 
+* [**Crashlytics**](http://try.crashlytics.com/sdk-android/) - crash reporting in real-­time. 
 * [**Google Play Services**](https://developer.android.com/google/play-services/index.html ) - for the [Google Analytics SDK](https://developers.google.com/analytics/devguides/collection/android/v4/) 
 * [**Google Support Library v13**](https://developer.android.com/tools/support-library/features.html)
 
