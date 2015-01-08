@@ -1,1 +1,1 @@
-### This guide has been moved to the main [Github repo](https://github.com/nstevens/androidguide/wiki)
+### This guide has been moved to the main [Github repo](https://github.com/nstevens/androidguide/)
