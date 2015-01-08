@@ -1,1 +1,1 @@
-### This guide has been moved to the main [Github repo](https://github.com/nstevens/androidguide/Libraries.md)
+### This guide has been moved to the main [Github repo](https://github.com/nstevens/androidguide/blob/master/Libraries.md)
